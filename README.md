@@ -125,8 +125,8 @@ npx tailwindcss@3 -c tailwind.config.js -i src/input.css -o assets/css/app.css -
    git remote add origin https://github.com/<USERNAME>/goldora-demo.git
    git push -u origin main
    ```
-2. Workflow موجود (`.github/workflows/pages.yml`) به‌طور خودکار Pages را فعال و پروژه را منتشر می‌کند (Settings → Pages → Source: GitHub Actions).
-3. آدرس: `https://<USERNAME>.github.io/goldora-demo/`
+2. Workflow موجود (`.github/workflows/pages.yml`) پروژه را با GitHub Actions منتشر می‌کند. **نکته:** اگر Pages برای ریپوی تازه از قبل فعال نباشد، اجرای اول با خطای `Create Pages site failed` متوقف می‌شود؛ یک‌بار به Settings → Pages بروید و Source را روی **GitHub Actions** بگذارید، سپس در تب Actions روی «Re-run all jobs» بزنید. (اکشن خودکار Workflow اجازهٔ فعال‌کردن Pages را ندارد.)
+3. آدرس نسخهٔ نمایشی: **https://alimuhammadiiii.github.io/Goldora-demo/** (فروشگاه: `/` · پنل مدیریت: `/admin.html`)
 
 مسیرها نسبی‌اند، روتر Hash-based است (رفرش صفحات بی‌خطا) و `.nojekyll` وجود دارد؛ بنابراین بدون تنظیمات اضافه روی GitHub Pages کار می‌کند.
 
