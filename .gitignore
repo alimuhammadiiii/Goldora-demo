@@ -1,0 +1,10 @@
+# ابزارهای محلی (Tailwind CLI، اسکریپت‌های QA، اسکرین‌شات‌ها)
+.tools/
+
+# وابستگی‌ها و فایل‌های سیستم
+node_modules/
+*.log
+.DS_Store
+Thumbs.db
+desktop.ini
+*.tmp
